@@ -6,7 +6,8 @@ numpy>=1.22.0
 h5py>=3.8.0
 
 # 深度学习框架 (先安装这部分)
-tensorflow==2.13.0
+tensorflow-cpu==2.13.0
+
 keras>=2.13.0
 
 # Web 框架

@@ -9,6 +9,11 @@ from retinaface import RetinaFace
 import io
 from typing import Optional
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 app = FastAPI()
 
 # 创建输出目录
